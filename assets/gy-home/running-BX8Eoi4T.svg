@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 220" preserveAspectRatio="xMinYMin slice">
+ <defs><linearGradient id="tone-running" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="154" y2="230"><stop stop-color="#c2f879" stop-opacity=".16"/><stop offset=".57" stop-color="#b8e963" stop-opacity=".46"/><stop offset="1" stop-color="#aee245" stop-opacity=".63"/></linearGradient></defs>
+ <g fill="url(#tone-running)"><path d="M17 144c19-8 45-13 65-25 20-12 34-30 50-57l12-20c6-9 14-11 22-3l18 17c13 12 37 8 46-8 5-8 8-22 17-24 11-2 18 7 23 16l40 83c7 14 3 27-10 33-21 10-60 11-88 17-39 10-73 29-127 33-31 2-73-6-77-26-3-14 1-28 9-36Z"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".73" d="M12 162c20 17 65 17 112 5 26-7 43-21 74-27 29-5 60-8 82-20"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".73" d="m123 79 26 12m-36 1 25 11m-35 2 24 10"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".54" d="M22 193c51 17 91 4 132-10"/></g>
+</svg>

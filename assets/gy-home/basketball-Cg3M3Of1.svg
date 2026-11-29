@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 193" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="surface" x1="35%" y1="0%" x2="65%" y2="100%">
+   <stop stop-color="#c2f879" stop-opacity=".125"/><stop offset="1" stop-color="#aee245" stop-opacity=".627"/>
+  </linearGradient>
+ </defs>
+ <path fill="url(#surface)" transform="translate(164.68 21.23) rotate(-24 148.57 121.59)" d="M187.2 0h110v243.18H0v-90A187.2 153.18 0 0 1 187.2 0Z"/>
+ <ellipse cx="341.89" cy="123.52" rx="129.17" ry="31.31" transform="rotate(-8 341.89 123.52)" fill="none" stroke="#f4ffd5" stroke-opacity=".733" stroke-width="3"/>
+</svg>

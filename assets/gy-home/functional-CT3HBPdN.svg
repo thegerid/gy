@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 220" preserveAspectRatio="xMinYMin slice">
+ <defs><linearGradient id="fill" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="154" y2="230"><stop stop-color="#c2f879" stop-opacity=".16"/><stop offset=".57" stop-color="#b8e963" stop-opacity=".46"/><stop offset="1" stop-color="#aee245" stop-opacity=".63"/></linearGradient></defs>
+ <g fill="url(#fill)">
+<path fill-rule="evenodd" d="M75 85 59 51c-10-20 2-38 24-38h91c20 0 32 17 24 36l-17 37c33 19 53 51 53 95 0 52-35 81-103 81S26 233 26 181c0-45 22-78 49-96Zm19-9c23-7 45-7 69 0l14-30c4-8-1-11-9-11H89c-8 0-12 5-8 13Z"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".54" d="M92 76c23-7 49-7 71 0"/>
+ </g>
+</svg>

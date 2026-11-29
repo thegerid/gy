@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 220" preserveAspectRatio="xMinYMin slice">
+ <defs><linearGradient id="tone-yoga" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="154" y2="230"><stop stop-color="#c2f879" stop-opacity=".16"/><stop offset=".57" stop-color="#b8e963" stop-opacity=".46"/><stop offset="1" stop-color="#aee245" stop-opacity=".63"/></linearGradient></defs>
+ <g fill="url(#tone-yoga)"><path d="M114 227c-43-4-91-28-110-81 20-3 42-1 64 9C49 135 42 101 44 67c19 1 39 11 55 27 2-26 19-57 42-80 23 22 39 52 43 78 15-15 36-26 64-30-1 38-12 69-33 93 21-9 47-13 72-7-30 56-81 85-138 80-11 2-24 1-35-1Z"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".73" d="M99 94c29 26 42 77 50 134 4-49 15-97 35-136M68 155c33 14 58 40 81 73 17-29 39-55 66-73"/>
+  <path fill="none" stroke="#f4ffd5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".54" d="M141 23c11 34 13 60 13 91"/></g>
+</svg>
