@@ -1,0 +1,34 @@
+/* Give the settings dialog its own real hit surface outside the bottom sheet.
+   The existing close handler only closes when the dialog itself is tapped. */
+dialog.exercise-sheet.gy-format-sheet {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  height: 100dvh !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+dialog.exercise-sheet.gy-format-sheet[open] {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  animation: none !important;
+}
+dialog.exercise-sheet.gy-format-sheet > section {
+  flex: 0 0 auto;
+  width: min(100%, 520px) !important;
+  max-height: 85dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.exercise-sheet.gy-format-sheet[open] > section {
+    animation: sheet-enter var(--gt-motion-sheet) both;
+  }
+}
