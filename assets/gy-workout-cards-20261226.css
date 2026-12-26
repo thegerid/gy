@@ -1,0 +1,45 @@
+/* Plan and completed workouts share concise, full-width exercise cards. */
+.gy-brief-stack{display:grid;grid-template-columns:1fr;gap:7px;min-width:0;margin-bottom:var(--gt-gap)}
+.gy-brief-card{min-width:0;background:var(--gt-panel)!important;color:var(--gt-text)!important;border-radius:15px!important;padding:12px 14px!important;margin:0!important;box-shadow:var(--gt-shadow)}
+.gy-brief-plan-card{display:flex!important;flex-direction:column;align-items:flex-start!important;justify-content:center!important;gap:5px;width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;min-height:0!important}
+.gy-brief-name{font-size:1rem;font-weight:800;line-height:1.3;text-align:left;color:var(--gt-text);display:block;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.gy-brief-badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+.gy-brief-chip{display:inline-flex;align-items:center;line-height:1.35;padding:4px 8px;border-radius:7px;background:var(--gt-surface);color:var(--gt-muted);font-weight:750;font-size:.78rem}
+.gy-brief-max{background:var(--gt-success-bg)!important;color:var(--gt-positive)!important}
+.gy-brief-result-card>summary{list-style:none;position:relative;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:0 23px 0 0!important;min-height:0!important}
+.gy-brief-result-card>summary::-webkit-details-marker{display:none}
+.gy-brief-chevron{position:absolute;top:3px;right:0;width:18px;height:18px;display:grid;place-items:center;color:var(--gt-muted)}
+.gy-brief-chevron svg{display:block;transition:transform .15s ease}
+.gy-brief-result-card[open] .gy-brief-chevron svg{transform:rotate(180deg)}
+.gy-brief-details{border-top:1px solid var(--gt-line);margin-top:11px;padding-top:7px}
+.gy-brief-result-table{border-collapse:separate;border-spacing:3px 4px;width:100%;table-layout:auto;font-size:.78rem;text-align:left}
+.gy-brief-result-table th,.gy-brief-result-table td{padding:5px 7px;text-align:left;font-weight:650}
+.gy-brief-result-table thead th{font-size:.72rem;color:var(--gt-muted);font-weight:650}
+.gy-brief-result-table tbody td{background:var(--gt-surface);border-radius:7px}
+.gy-brief-result-table tbody td:last-child{background:transparent;font-weight:800;width:20px;text-align:center;padding:3px}
+.gy-brief-result-table tbody .gy-brief-set-done td{background:var(--gt-success-bg);color:var(--gt-positive)}
+.gy-brief-result-table tbody .gy-brief-set-done td:last-child{background:transparent}
+.gy-brief-result-table tbody th{font-size:.7rem;max-width:72px;overflow-wrap:anywhere;color:var(--gt-muted)}
+.gy-brief-history{margin-top:5px!important;font-size:.78rem;min-height:32px!important;padding:6px 0!important}
+.gy-brief-group{padding:9px!important;background:var(--gt-panel);margin:0!important;border-radius:15px;display:grid;gap:7px}
+.gy-brief-group-heading{display:flex;align-items:center;justify-content:space-between;font-size:.85rem;padding:4px 5px}
+.gy-brief-group-heading span{font-size:.74rem;color:var(--gt-muted)}
+.gy-brief-group>.gy-brief-card{background:var(--gt-bg)!important;box-shadow:none}
+.gy-tonnage-card{width:100%;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:9px;padding:13px 15px!important;background:var(--gt-panel)!important;border-radius:16px!important;color:var(--gt-text)!important;white-space:normal;text-align:left;margin-bottom:var(--gt-gap)!important}
+.gy-tonnage-label{display:flex;flex-direction:column;font-size:.88rem;color:var(--gt-muted);font-weight:750;line-height:1.3;min-width:0}
+.gy-tonnage-label small{font-size:.65rem;color:var(--gt-chart);margin-top:4px;font-weight:650}
+.gy-tonnage-value{font-size:1.55rem;font-weight:850;white-space:nowrap;margin-left:auto;line-height:1.15;letter-spacing:-.03em}
+.gy-tonnage-value small{font-size:.85rem;color:var(--gt-muted);margin-left:5px;letter-spacing:0}
+.gy-tonnage-card>svg{flex:none;color:var(--gt-muted)}
+.gy-results-edit{width:100%}
+.gy-results-settings{padding:11px 14px!important;border-radius:15px!important}
+.gy-results-settings>summary{font-size:.88rem;font-weight:750;color:var(--gt-muted);cursor:pointer}
+.gy-results-settings .reset-action{margin:12px 0 0}
+.gy-results-settings .reset-action button{width:100%}
+.gy-program-view-title+.gy-program-view-actions+.week-panel .week-calendar,.week-panel .week-calendar{gap:7px}
+.week-panel .week-nav .icon-button{width:36px;min-width:36px;min-height:36px;height:36px}
+.week-panel .week-day{min-height:42px;padding-block:4px;border-radius:12px}
+.week-panel .week-controls .inline-date{min-height:36px}
+@media(max-width:350px){.gy-brief-card{padding:10px 11px!important}.gy-tonnage-card{padding:11px!important}.gy-tonnage-value{font-size:1.3rem}.gy-tonnage-label{font-size:.79rem}.gy-brief-name{font-size:.93rem}.gy-brief-result-table th,.gy-brief-result-table td{padding:4px}}
+.gy-tonnage-value{display:inline-flex!important;align-items:baseline;gap:4px;flex:none}
+.gy-tonnage-value small{display:inline!important;margin-left:0!important;white-space:nowrap}
